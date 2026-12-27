@@ -1,0 +1,19 @@
+{
+  "name": "bip-files-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "用友BIP系统初始化资料收集 - 后端服务",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "init-db": "node scripts/init-db.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.0",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "mysql2": "^3.15.0"
+  }
+}

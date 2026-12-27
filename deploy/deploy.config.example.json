@@ -1,0 +1,19 @@
+{
+  "host": "192.168.3.166",
+  "port": 22,
+  "user": "root",
+  "password": "",
+  "remoteDir": "/opt/bip-files",
+  "serverPort": 8080,
+  "webPort": 80,
+  "seedDemoFiles": false,
+  "adminPassword": "",
+  "reviewerPassword": "",
+  "db": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "bipfiles",
+    "password": "",
+    "name": "bip_files"
+  }
+}

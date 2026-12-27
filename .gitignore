@@ -1,0 +1,15 @@
+node_modules/
+web/dist/
+server/data/
+server/.env
+deploy/*.log
+deploy/deploy.config.local.json
+.DS_Store
+
+# 本机部署配置（含真实口令，不入库；模板见 deploy/deploy.config.example.json）
+deploy/deploy.config.json
+# 工作区记忆与本地备份
+.workbuddy/
+*.bak
+*.dump
+*.sql.gz
